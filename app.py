@@ -1,0 +1,1 @@
+print("mohan is my friend ")
