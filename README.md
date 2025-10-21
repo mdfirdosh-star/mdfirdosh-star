@@ -1,4 +1,4 @@
-# pizza program
+# pizza program mini
 pizza_size=(input("enter your pizza size \n m,s,l").lower())
 cold_drink=(input("should you want to cold drink \n y, n")).lower()
 total_bill=0
